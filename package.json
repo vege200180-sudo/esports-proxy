@@ -1,0 +1,17 @@
+{
+  "name": "hltv-proxy",
+  "version": "1.0.0",
+  "description": "Proxy server for HLTV data",
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  }
+}
